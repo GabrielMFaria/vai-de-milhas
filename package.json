@@ -12,7 +12,7 @@
     "test:load-envs": "dotenv -e .env.test",
     "test": "npm run test:load-envs -- jest -- --runInBand",
     "test:coverage": "npm run test -- --coverage",
-    "test:integration": "dotenv -e .env.test -- jest tests/integration --runInBand",
+    "test:integration": "npm run test:load-envs -- jest tests/integration -- --runInBand",
     "test:integration:coverage": "npm run test:integration -- --coverage",
     "test:integration:migration:run": "npm run test:load-envs prisma migrate deploy",
     "test:unit": "jest tests/unit",
